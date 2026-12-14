@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "MCP server for in-force Azerbaijani law (e-qanun.az) and official state texts (president.az, mfa.gov.az)"
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "khanprod" }]
 keywords = ["mcp", "azerbaijan", "law", "e-qanun", "model-context-protocol"]
 dependencies = []
