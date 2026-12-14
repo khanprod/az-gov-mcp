@@ -1,0 +1,907 @@
+{
+ "_source": "Official Azerbaijani state names harvested from mfa.gov.az country pages and its protocol catalogue, with president.az for states without an MFA page. Harvested 2026-09-10.",
+ "official_full": {
+  "ABŞ": {
+   "region": "amerika",
+   "mfa_slug": "abs"
+  },
+  "Albaniya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "albaniya"
+  },
+  "Almaniya Federativ Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "almaniya"
+  },
+  "Andorra Knyazlığı": {
+   "region": "avropa",
+   "mfa_slug": "andorra"
+  },
+  "Anqola Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "anqola"
+  },
+  "Antiqua və Barbuda": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/59212"
+  },
+  "Argentina": {
+   "region": "amerika",
+   "mfa_slug": "argentina"
+  },
+  "Avstraliya İttifaqı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "avstraliyaa"
+  },
+  "Avstriya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "avstriya"
+  },
+  "Baham Adaları Birliyi": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/65825"
+  },
+  "Banqladeş Xalq Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "banqlades"
+  },
+  "Barbados": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/59212"
+  },
+  "Belarus": {
+   "region": "avropa",
+   "mfa_slug": "belarus"
+  },
+  "Beliz": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/59212"
+  },
+  "Belçika Krallığı": {
+   "region": "avropa",
+   "mfa_slug": "belcika"
+  },
+  "Benin Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "benin"
+  },
+  "Birləşmiş Krallıq": {
+   "region": "avropa",
+   "mfa_slug": "boyuk-britaniya"
+  },
+  "Birləşmiş Ərəb Əmirlikləri (BƏƏ)": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "bee"
+  },
+  "Boliviya": {
+   "region": "amerika",
+   "mfa_slug": "boliviya"
+  },
+  "Bolqarıstan Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "bolqaristan"
+  },
+  "Bosniya və Herseqovina": {
+   "region": "avropa",
+   "mfa_slug": "bosniya-ve-herseqovina"
+  },
+  "Botsvana Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "botsvana-respublikasi"
+  },
+  "Braziliya": {
+   "region": "amerika",
+   "mfa_slug": "braziliya"
+  },
+  "Bruney-Darüssalam": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "bruney"
+  },
+  "Burkina Faso": {
+   "region": "afrika",
+   "mfa_slug": "burkina-faso"
+  },
+  "Burundi Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "burundi"
+  },
+  "Butan Krallığı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "butan"
+  },
+  "Bəhreyn Krallığı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "behreyn"
+  },
+  "Cibuti Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "cibuti"
+  },
+  "Cənubi Afrika Respublikası (CAR)": {
+   "region": "afrika",
+   "mfa_slug": "cenubi-afrika-respublikasi"
+  },
+  "Cənubi Sudan": {
+   "region": "afrika",
+   "mfa_slug": "cenubi-sudan"
+  },
+  "Danimarka Krallığı": {
+   "region": "avropa",
+   "mfa_slug": "danimarka"
+  },
+  "Dominika Birliyi": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/files/Protocol/MXM_MFA_Catalogue_Az_Averta_June_2026.pdf"
+  },
+  "Dominikan Respublikası": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/69023"
+  },
+  "Efiopiya Federativ Demokratik Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "efiopiya"
+  },
+  "Ekvador Respublikası": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/68761"
+  },
+  "Ekvatorial Qvineya Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "ekvatorial-qvineya"
+  },
+  "El-Salvador Respublikası": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/67454"
+  },
+  "Eritreya Dövləti": {
+   "region": "afrika",
+   "mfa_slug": "eritreya"
+  },
+  "Estoniya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "estoniya"
+  },
+  "Esvatini Krallığı": {
+   "region": "afrika",
+   "mfa_slug": "esvatini"
+  },
+  "Fici Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "fici"
+  },
+  "Filippin Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "filippin"
+  },
+  "Finlandiya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "finlandiya"
+  },
+  "Fransa Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "fransa"
+  },
+  "Fələstin Dövləti": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "felestin"
+  },
+  "Gürcüstan": {
+   "region": "avropa",
+   "mfa_slug": "gurcustan"
+  },
+  "Haiti": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/62274"
+  },
+  "Hindistan Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "hindistan"
+  },
+  "Honduras": {
+   "region": "amerika",
+   "mfa_slug": "honduras"
+  },
+  "Kabo-Verde Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "kabo-verde"
+  },
+  "Kamboca Krallığı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "kamboca"
+  },
+  "Kamerun Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "kamerun"
+  },
+  "Kanada": {
+   "region": "amerika",
+   "mfa_slug": "kanada"
+  },
+  "Keniya Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "keniya"
+  },
+  "Kipr": {
+   "region": "avropa",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/files/viza%20rusum%20new.pdf"
+  },
+  "Kolumbiya": {
+   "region": "amerika",
+   "mfa_slug": "kolumbiya"
+  },
+  "Konqo Demokratik Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "konqo-dr"
+  },
+  "Konqo Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "konqo-respublikasi"
+  },
+  "Koreya Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "koreya-respublikasi"
+  },
+  "Koreya Xalq Demokratik Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "koreya-xalq-demokratik-respublikasi"
+  },
+  "Kosta Rika": {
+   "region": "amerika",
+   "mfa_slug": "kosta-rika"
+  },
+  "Kot-d’İvuar Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "kot-divuar"
+  },
+  "Kuba": {
+   "region": "amerika",
+   "mfa_slug": "kuba"
+  },
+  "Küveyt Dövləti": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "kuveyt"
+  },
+  "Laos Xalq Demokratik Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "laos-xalq-demokratik-respublikasi"
+  },
+  "Latviya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "latviya"
+  },
+  "Lesoto Krallığı": {
+   "region": "afrika",
+   "mfa_slug": "lesoto"
+  },
+  "Liberiya Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "liberiya"
+  },
+  "Litva Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "litva"
+  },
+  "Livan Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "livan"
+  },
+  "Liviya Dövləti": {
+   "region": "afrika",
+   "mfa_slug": "liviya"
+  },
+  "Lixtenşteyn Knyazlığı": {
+   "region": "avropa",
+   "mfa_slug": "lixtensteyn"
+  },
+  "Lüksemburq Böyük Hersoqluğu": {
+   "region": "avropa",
+   "mfa_slug": "luksemburq"
+  },
+  "Macarıstan Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "macaristan"
+  },
+  "Madaqaskar Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "madaqaskar"
+  },
+  "Malavi Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "malavi"
+  },
+  "Malayziya": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "malayziya"
+  },
+  "Maldiv Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "maldiv"
+  },
+  "Mali Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "mali"
+  },
+  "Malta Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "malta"
+  },
+  "Marşal Adaları": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/files/Protocol/MXM_MFA_Catalogue_Az_Averta_June_2026.pdf"
+  },
+  "Mavriki Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "mavriki"
+  },
+  "Mavritaniya İslam Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "mavritaniya"
+  },
+  "Meksika": {
+   "region": "amerika",
+   "mfa_slug": "meksika"
+  },
+  "Mikroneziya Federativ Ştatları": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/az/news/no23426"
+  },
+  "Misir Ərəb Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "misir"
+  },
+  "Moldova Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "moldova"
+  },
+  "Monako Knyazlığı": {
+   "region": "avropa",
+   "mfa_slug": "monako"
+  },
+  "Monqolustan": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "monqolustan"
+  },
+  "Monteneqro Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "monteneqro"
+  },
+  "Mozambik Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "mozambik"
+  },
+  "Myanma İttifaqı Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "myanma"
+  },
+  "Müqəddəs Taxt-Tac": {
+   "region": "avropa",
+   "mfa_slug": "muqeddes-taxt-tac"
+  },
+  "Mərakeş Krallığı": {
+   "region": "afrika",
+   "mfa_slug": "merakes"
+  },
+  "Mərkəzi Afrika Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "merkezi-afrika-respublikasi"
+  },
+  "Namibiya Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "namibiya"
+  },
+  "Nauru Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/files/Protocol/MXM_MFA_Catalogue_Az_Averta_June_2026.pdf"
+  },
+  "Nepal Federativ Demokratik Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "nepal"
+  },
+  "Niderland Krallığı": {
+   "region": "avropa",
+   "mfa_slug": "niderland"
+  },
+  "Niger Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "niger"
+  },
+  "Nigeriya Federativ Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "nigeriya"
+  },
+  "Nikaraqua": {
+   "region": "amerika",
+   "mfa_slug": "nikaraqua"
+  },
+  "Norveç Krallığı": {
+   "region": "avropa",
+   "mfa_slug": "norvec"
+  },
+  "Oman Sultanlığı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "oman"
+  },
+  "Pakistan İslam Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "pakistan"
+  },
+  "Palau Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/67351"
+  },
+  "Panama": {
+   "region": "amerika",
+   "mfa_slug": "panama"
+  },
+  "Papua Yeni Qvineya": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/files/Protocol/MXM_MFA_Catalogue_Az_Averta_June_2026.pdf"
+  },
+  "Paraqvay": {
+   "region": "amerika",
+   "mfa_slug": "paraqvay"
+  },
+  "Peru": {
+   "region": "amerika",
+   "mfa_slug": "peru"
+  },
+  "Polşa Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "polsa"
+  },
+  "Portuqaliya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "portuqaliya"
+  },
+  "Qabon Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "qabon"
+  },
+  "Qambiya Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "qambiya"
+  },
+  "Qana Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "qana"
+  },
+  "Qayana Kooperativ Respublikası": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/68221"
+  },
+  "Qazaxıstan Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "qazaxistan"
+  },
+  "Qrenada": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/59212"
+  },
+  "Qvatemala": {
+   "region": "amerika",
+   "mfa_slug": "qvatemala"
+  },
+  "Qvineya Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "qvineya"
+  },
+  "Qvineya-Bisau Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "qvineya-bisau"
+  },
+  "Qırğız Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "qirgizistan"
+  },
+  "Qəmər Adaları İttifaqı": {
+   "region": "afrika",
+   "mfa_slug": "qemer-adalari"
+  },
+  "Qətər Dövləti": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "qeter"
+  },
+  "Ruanda Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "ruanda"
+  },
+  "Rumıniya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "ruminiya"
+  },
+  "Rusiya Federasiyası": {
+   "region": "avropa",
+   "mfa_slug": "rusiya-federasiyasi"
+  },
+  "Samoa": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/59212"
+  },
+  "San Marino Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "san-marino"
+  },
+  "San-Tome və Prinsipi Demokratik Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "san-tome-ve-prinsipi"
+  },
+  "Santa Lusiya": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/files/Protocol/MXM_MFA_Catalogue_Az_Averta_June_2026.pdf"
+  },
+  "Seneqal Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "seneqal"
+  },
+  "Sent Kits və Nevis": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/files/Protocol/MXM_MFA_Catalogue_Az_Averta_June_2026.pdf"
+  },
+  "Sent Vinsent və Qrenadin": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/59212"
+  },
+  "Serbiya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "serbiya"
+  },
+  "Seyşel Adaları Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "seysel-adalari"
+  },
+  "Sinqapur Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "sinqapur"
+  },
+  "Slovakiya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "slovakiya"
+  },
+  "Sloveniya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "sloveniya"
+  },
+  "Solomon Adaları": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/files/Protocol/MXM_MFA_Catalogue_Az_Averta_June_2026.pdf"
+  },
+  "Somali Federativ Respublikası": {
+   "region": "afrika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/72869"
+  },
+  "Sudan Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "sudan"
+  },
+  "Surinam Respublikası": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/67830"
+  },
+  "Suriya Ərəb Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "suriya"
+  },
+  "Syerra-Leone Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "syerra-leone"
+  },
+  "Səudiyyə Ərəbistanı Krallığı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "seudiyye-erebistani"
+  },
+  "Tacikistan Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "tacikistan"
+  },
+  "Tailand Krallığı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "tayland"
+  },
+  "Tanzaniya Birləşmiş Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "tanzaniya"
+  },
+  "Timor-Leste Demokratik Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "timor-leste"
+  },
+  "Tonqa Krallığı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/65825"
+  },
+  "Toqo Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "toqo"
+  },
+  "Trinidad və Tobaqo Respublikası": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/73397"
+  },
+  "Tunis Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "tunis"
+  },
+  "Tuvalu": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/67325"
+  },
+  "Türkiyə Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "turkiye"
+  },
+  "Türkmənistan": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "turkmenistan"
+  },
+  "Ukraine": "Ukrayna",
+  "Ukrayna": {
+   "region": "avropa",
+   "mfa_slug": "ukrayna"
+  },
+  "Uqanda Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "uqanda"
+  },
+  "Uruqvay": {
+   "region": "amerika",
+   "mfa_slug": "uruqvay"
+  },
+  "Vanuatu Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": null,
+   "source": "https://mfa.gov.az/az/news/no26417-xarici-isler-naziri-elmar-memmedyarov-vanuatu-respublikasinin-xarici-elaqeler-beynelxalq-emekdasliq-ve-xarici-ticaret-naziri-bruno-leingkone-ile-gorusub"
+  },
+  "Venesuela": {
+   "region": "amerika",
+   "mfa_slug": "venesuela"
+  },
+  "Vyetnam Sosialist Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "vyetnam"
+  },
+  "Xorvatiya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "xorvatiya"
+  },
+  "Yamayka": {
+   "region": "amerika",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/69556"
+  },
+  "Yaponiya": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "yaponiya"
+  },
+  "Yeni Zelandiya": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "yeni-zelandiya"
+  },
+  "Yunanıstan": {
+   "region": "avropa",
+   "mfa_slug": "yunanistan"
+  },
+  "Yəmən Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "yemen"
+  },
+  "Zambiya Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "zambiya"
+  },
+  "Zimbabve Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "zimbabve"
+  },
+  "Çad Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "cad"
+  },
+  "Çex Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "cexiya"
+  },
+  "Çili": {
+   "region": "amerika",
+   "mfa_slug": "cili"
+  },
+  "Çili Respublikası": {
+   "region": "amerika",
+   "mfa_slug": "cili"
+  },
+  "Çin Xalq Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "cin"
+  },
+  "Özbəkistan Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "ozbekistan"
+  },
+  "İndoneziya Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "indoneziya"
+  },
+  "İordaniya Haşimilər Krallığı": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "iordaniya"
+  },
+  "İran İslam Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "iran"
+  },
+  "İraq Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "iraq"
+  },
+  "İrlandiya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "irlandiya"
+  },
+  "İslandiya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "islandiya"
+  },
+  "İspaniya Krallığı": {
+   "region": "avropa",
+   "mfa_slug": "ispaniya"
+  },
+  "İsrail Dövləti": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "israil"
+  },
+  "İsveç Krallığı": {
+   "region": "avropa",
+   "mfa_slug": "isvec"
+  },
+  "İsveçrə Konfederasiyası": {
+   "region": "avropa",
+   "mfa_slug": "isvecre"
+  },
+  "İtaliya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "italiya"
+  },
+  "Şimali Kipr Türk Cümhuriyyəti": {
+   "region": "avropa",
+   "mfa_slug": null,
+   "source": "https://president.az/az/articles/view/72113"
+  },
+  "Şimali Makedoniya Respublikası": {
+   "region": "avropa",
+   "mfa_slug": "simali-makedoniya"
+  },
+  "Şri Lanka Demokratik Sosialist Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "sri-lanka"
+  },
+  "Əfqanıstan İslam Respublikası": {
+   "region": "asiya-ve-okeaniya",
+   "mfa_slug": "efqanistan"
+  },
+  "Əlcəzair Xalq Demokratik Respublikası": {
+   "region": "afrika",
+   "mfa_slug": "elcezair"
+  }
+ },
+ "short_form_for_citizenship": {
+  "Hindistan Respublikası": "Hindistan",
+  "Pakistan İslam Respublikası": "Pakistan",
+  "İraq Respublikası": "İraq",
+  "Gürcüstan": "Gürcüstan",
+  "Keniya Respublikası": "Keniya",
+  "Malayziya": "Malayziya",
+  "Livan Respublikası": "Livan",
+  "Türkmənistan": "Türkmənistan",
+  "Birləşmiş Krallıq": "Birləşmiş Krallıq",
+  "Qazaxıstan Respublikası": "Qazaxıstan",
+  "Polşa Respublikası": "Polşa",
+  "İspaniya Krallığı": "İspaniya",
+  "ABŞ": "ABŞ",
+  "Kot-d’İvuar Respublikası": "Kot-d’İvuar",
+  "Meksika": "Meksika",
+  "Özbəkistan Respublikası": "Özbəkistan",
+  "Misir Ərəb Respublikası": "Misir",
+  "Mərakeş Krallığı": "Mərakeş",
+  "Syerra-Leone Respublikası": "Syerra-Leone",
+  "Burkina Faso": "Burkina Faso",
+  "Uqanda Respublikası": "Uqanda",
+  "Tacikistan Respublikası": "Tacikistan",
+  "Fransa Respublikası": "Fransa",
+  "İndoneziya Respublikası": "İndoneziya",
+  "Qırğız Respublikası": "Qırğızıstan",
+  "Peru": "Peru",
+  "Nepal Federativ Demokratik Respublikası": "Nepal",
+  "İsveçrə Konfederasiyası": "İsveçrə",
+  "Tanzaniya Birləşmiş Respublikası": "Tanzaniya",
+  "El-Salvador Respublikası": "El-Salvador",
+  "İordaniya Haşimilər Krallığı": "İordaniya",
+  "Ruanda Respublikası": "Ruanda",
+  "Braziliya": "Braziliya",
+  "Nigeriya Federativ Respublikası": "Nigeriya",
+  "Malavi Respublikası": "Malavi",
+  "İtaliya Respublikası": "İtaliya",
+  "Çili": "Çili",
+  "Antiqua və Barbuda": "Antiqua və Barbuda",
+  "Barbados": "Barbados",
+  "Beliz": "Beliz",
+  "Kipr": "Kipr",
+  "Dominikan Respublikası": "Dominikan Respublikası",
+  "Ekvador Respublikası": "Ekvador",
+  "Qrenada": "Qrenada",
+  "Qayana Kooperativ Respublikası": "Qayana",
+  "Haiti": "Haiti",
+  "Yamayka": "Yamayka",
+  "Şimali Kipr Türk Cümhuriyyəti": "Şimali Kipr",
+  "Palau Respublikası": "Palau",
+  "Samoa": "Samoa",
+  "Somali Federativ Respublikası": "Somali",
+  "Sent Vinsent və Qrenadin": "Sent Vinsent və Qrenadin",
+  "Surinam Respublikası": "Surinam",
+  "Tonqa Krallığı": "Tonqa",
+  "Trinidad və Tobaqo Respublikası": "Trinidad və Tobaqo",
+  "Tuvalu": "Tuvalu",
+  "Dominika Birliyi": "Dominika",
+  "Nauru Respublikası": "Nauru",
+  "Santa Lusiya": "Santa Lusiya",
+  "Marşal Adaları": "Marşal Adaları",
+  "Sent Kits və Nevis": "Sent Kits və Nevis",
+  "Vanuatu Respublikası": "Vanuatu",
+  "Baham Adaları Birliyi": "Baham Adaları",
+  "Solomon Adaları": "Solomon Adaları",
+  "Papua Yeni Qvineya": "Papua Yeni Qvineya",
+  "Mikroneziya Federativ Ştatları": "Mikroneziya Federativ Ştatları",
+  "Qvatemala": "Qvatemala",
+  "Şri Lanka Demokratik Sosialist Respublikası": "Şri Lanka",
+  "Tunis Respublikası": "Tunis",
+  "İsveç Krallığı": "İsveç",
+  "Honduras": "Honduras",
+  "Ukrayna": "Ukrayna",
+  "Kolumbiya": "Kolumbiya",
+  "İrlandiya Respublikası": "İrlandiya"
+ },
+ "visa_free_group_ii": [
+  "Belarus",
+  "Çin",
+  "Gürcüstan",
+  "Qazaxıstan",
+  "Qırğızıstan",
+  "Moldova",
+  "Özbəkistan",
+  "Rusiya",
+  "Tacikistan",
+  "Ukrayna",
+  "Türkiyə",
+  "Qətər",
+  "Birləşmiş Ərəb Əmirlikləri",
+  "Serbiya",
+  "Albaniya",
+  "Mərakeş",
+  "Maldiv Respublikası"
+ ]
+}
