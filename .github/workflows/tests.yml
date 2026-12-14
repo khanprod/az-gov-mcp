@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: PYTHONPATH=src python -m unittest -v tests.test_server
+      - name: installed entry point answers initialize
+        run: |
+          pip install .
+          echo '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}' | az-gov-mcp | grep -q '"serverInfo"'

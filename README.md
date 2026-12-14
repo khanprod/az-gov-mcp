@@ -1,5 +1,7 @@
 # az-gov-mcp
 
+[![tests](https://github.com/khanprod/az-gov-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/khanprod/az-gov-mcp/actions/workflows/tests.yml)
+
 An MCP server that gives AI assistants the in-force text of Azerbaijani law and official state wording, read
 live from the primary sources: [e-qanun.az](https://e-qanun.az), [president.az](https://president.az) and
 [mfa.gov.az](https://mfa.gov.az). No API keys, no dependencies beyond the Python standard library.
