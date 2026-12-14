@@ -32,7 +32,8 @@ president.az for states mfa.gov.az does not list (compiled 10 September 2026). E
 This is an unofficial, independent project and is not affiliated with or endorsed by the Government of the
 Republic of Azerbaijan or the operators of e-qanun.az, president.az or mfa.gov.az. The authoritative text is
 the one published on those sites, so check it there before relying on it. The server identifies itself with the
-User-Agent `az-gov-mcp/0.1` and fetches one page per tool call.
+User-Agent `az-gov-mcp/0.1` and fetches one page per tool call. Requests for act text carry `e-qanun.az` as
+the Referer, because e-qanun.az serves its document files only to links from its own pages.
 
 ## Install
 
